@@ -17,7 +17,7 @@ Rotate horizontal YouTube Shorts videos on PC (Microsoft Edge / Chromium browser
 
 **Mouse only:**
 - Click the pinned extension icon in the top-right toolbar to toggle rotation.
-- Use the 3 vertical overlay buttons (`복귀`, `-90°`, `+90°`) at the top-right corner.
+- Use the 3 vertical overlay buttons (`ESC`, `-90°`, `+90°`) at the top-right corner.
 
 ## Installation (Edge)
 1. Download or clone this repository.
