@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Shorts Landscape Overlay",
+  "version": "1.0.2",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_title": "쇼츠 가로 회전 토글"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
