@@ -118,7 +118,7 @@ const btnStyle =
   "padding:8px 12px;background:rgba(0,0,0,.7);color:#fff;border:1px solid #555;border-radius:6px;cursor:pointer;";
 
 const resetBtn = document.createElement("button");
-resetBtn.textContent = "복귀";
+resetBtn.textContent = "ESC";
 resetBtn.style.cssText = btnStyle;
 resetBtn.onclick = (e) => {
   e.stopPropagation();
