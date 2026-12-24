@@ -4,7 +4,7 @@
   "version": "1.0.2",
   "permissions": ["activeTab", "scripting"],
   "action": {
-    "default_title": "쇼츠 가로 회전 토글"
+    "default_title": "Rotate YouTube Shorts"
   },
   "background": {
     "service_worker": "background.js"
